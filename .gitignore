@@ -1,0 +1,36 @@
+Django
+*.log
+*.pot
+*.pyc
+pycache/
+db.sqlite3
+media/
+
+Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+IDE
+.vscode/
+.idea/
+
+OS
+.DS_Store
+Thumbs.db
+
+Database (PostgreSQL backup files)
+*.backup
+*.dump
+
+Static files collected
+staticfiles/
+
+Archivos de configuración local
+local_settings.py
+settings_local.py
+
+Archivos de entorno
+*.env
